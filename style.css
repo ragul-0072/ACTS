@@ -1,0 +1,28 @@
+body { margin: 0; font-family: Arial; }
+
+#map {
+  width: 75%;
+  height: 100vh;
+  float: left;
+}
+
+#info {
+  width: 25%;
+  height: 100vh;
+  float: right;
+  padding: 12px;
+  background: #f4f4f4;
+  overflow-y: auto;
+}
+
+#toolbar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 999;
+}
+
+button {
+  margin: 3px;
+  padding: 6px 10px;
+}
